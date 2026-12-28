@@ -9,494 +9,494 @@
   "payload": {
     "file": "catalog.json.gz",
     "form": "parsed-catalog",
-    "sha256": "463cec78cd49c6bd54a98dc11aca44f5d214573ba4c28342545fcb0bd766f5f2"
+    "sha256": "fdb0de702f0426db82b1b1660ab05d98fd242380d436bd60ecafc378bbdb1d6d"
   },
   "sources": [
     {
-      "fetched_at": "2026-08-11T15:59:45.598102Z",
+      "fetched_at": "2026-12-28T18:04:47.886733399Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27australiacentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "216bc80e21a48a784336f3cd869a10bf70bd5f540436a2f5d437790287a6799a"
+      "sha256": "2d6f321273ccde3a3e38600e4d050f8b216fee2d60e08aa5d06776f7ed3fdf46"
     },
     {
-      "fetched_at": "2026-08-11T15:59:47.097621Z",
+      "fetched_at": "2026-12-28T18:04:50.71290207Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27australiacentral2%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "3564eba9e24190ea43676d2e32b0ae5fcae4d4bafad62c01502753dfd0025c49"
+      "sha256": "795d1602c99f5f0864c235f3c669ed9f3e3dc67599f905db4bb5def6eef9fe9b"
     },
     {
-      "fetched_at": "2026-08-11T15:59:48.302562Z",
+      "fetched_at": "2026-12-28T18:04:52.806147287Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27australiaeast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "7e12f05e3e45a2d1d25515ef92b1c2d75b6c868856a13ee9f8f7c91e5e67b399"
+      "sha256": "f2e9c0f48f83c2a2b0258ce0f3cfe779aac8747ac0c2e8233427095e66f1b4c6"
     },
     {
-      "fetched_at": "2026-08-11T15:59:50.188285Z",
+      "fetched_at": "2026-12-28T18:04:56.468265567Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27australiasoutheast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "79ffdff19e505f49f3cfb99c93541d1db506bc8f7e5056d4e4df7f287933f11d"
+      "sha256": "14a0753b918860e9ba5836f012b3d76756f83a3e762e820b42f4a67fb02f40fe"
     },
     {
-      "fetched_at": "2026-08-11T15:59:51.383625Z",
+      "fetched_at": "2026-12-28T18:04:58.848695993Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27austriaeast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "2aa1e4e103858037d1f23b67bf66bf119d1ca2384ee3c98a8e1b7fc8547db75a"
+      "sha256": "2f156bbd1cfe63553e92b61ba0292f82d541fdaa6a8dcce87e36345db2adeae6"
     },
     {
-      "fetched_at": "2026-08-11T15:59:52.276599Z",
+      "fetched_at": "2026-12-28T18:05:00.709902814Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27belgiumcentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "a898b33377e24fbb903cabcb3d6e94bf23a13c5f935be2b76d6fe8e53e1d46d6"
+      "sha256": "6c92b842fce7a811fc9b8939b74681012f7573f01ae4adf89663a70ae9114683"
     },
     {
-      "fetched_at": "2026-08-11T15:59:53.4182Z",
+      "fetched_at": "2026-12-28T18:05:02.01200605Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27brazilsouth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "ef0d8c132ef4c17ad4bc0ccd05b9df412ce723684f9c651c1cf63db402b35e3f"
+      "sha256": "fa0c9e9d02686eb692d3941ac3aac96792f596e388855a12cad087d78d985abb"
     },
     {
-      "fetched_at": "2026-08-11T15:59:54.989333Z",
+      "fetched_at": "2026-12-28T18:05:05.162346603Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27brazilsoutheast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "4ab62da79848c36489652481bcad60a7779848ca8528037b3d4612b55875539d"
+      "sha256": "cdf96779fc219ad69acf748795df648c389e47f7736d2e0c652f83872ba9a7a5"
     },
     {
-      "fetched_at": "2026-08-11T15:59:56.138397Z",
+      "fetched_at": "2026-12-28T18:05:06.928470602Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27canadacentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "e792bd4ded4b997e6c66f92b701d91dfcef7882dff50f10326a03885f914e3e6"
+      "sha256": "0354ca0c2ccac6d1456a273358bf2eb3ab4e21dd22cc0cc4cb583b92f30cf01d"
     },
     {
-      "fetched_at": "2026-08-11T15:59:57.876608Z",
+      "fetched_at": "2026-12-28T18:05:09.752689297Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27canadaeast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "7520356e7edc7a5ba1c5dad0aa5ddc0ed8b1a7caa0b688327f17b94489932da1"
+      "sha256": "d5bcd9c54dda8f50e29a214c5b14c9a14bc2c084edfa782ca043724ba0081f9f"
     },
     {
-      "fetched_at": "2026-08-11T15:59:59.475863Z",
+      "fetched_at": "2026-12-28T18:05:11.570547624Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27centralindia%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f5fb5f122cb0b3d2b00ebf095f77ad6f411f4ae73c0c102b2a9bfe7c1158b1a1"
+      "sha256": "f840322c4ed3226b0e0180914cc3d5c13e7dabd16dd6878e445722ebd4b3956b"
     },
     {
-      "fetched_at": "2026-08-11T16:00:01.390593Z",
+      "fetched_at": "2026-12-28T18:05:14.636284904Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27centralus%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "6d2bb68e7910b4bd20bb1d1324f4b7e91790605c8b9efa36041a10d2924a4e09"
+      "sha256": "21b89145b3d8d8577b07386e7c460b65cf54af82d2cefc1f1d5f46131f5cc2ea"
     },
     {
-      "fetched_at": "2026-08-11T16:00:03.320612Z",
+      "fetched_at": "2026-12-28T18:05:18.26216951Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27eastasia%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f8fca6bb2856caa2cea64645d47a89f9595aa294b90de46072a9ccb064ae7224"
+      "sha256": "eff41b54b3a614351f8e034467a77b1c2dc3ca761330d06e4cb967d820b2e0d8"
     },
     {
-      "fetched_at": "2026-08-11T16:00:04.946326Z",
+      "fetched_at": "2026-12-28T18:05:21.08659738Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27eastus%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "999e51ff160c785284c44bc648c32d428283f4550861956927c9d8bb873f154b"
+      "sha256": "56f9eb953f94a748500288ec0b4ff95b2818b37335590f52bca49d2a2957b525"
     },
     {
-      "fetched_at": "2026-08-11T16:00:07.062631Z",
+      "fetched_at": "2026-12-28T18:05:23.46149569Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27eastus2%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "196901b1b79dadf16b241dc7997939ecfde0af4bda7aa312ff352032ac6b6f0a"
+      "sha256": "aded856607123cbe1820ef6c57678276eda73d4ac3385809f982236881a68865"
     },
     {
-      "fetched_at": "2026-08-11T16:00:09.197185Z",
+      "fetched_at": "2026-12-28T18:05:27.589904362Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27francecentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "64b94908225ca55bf45c0453de8a7eff856ba7920698903bdf1c7332bafbb21d"
+      "sha256": "182737f3dfd14e8c9f50baf60b61d3572d9c19c1868266c647f302fedb01397e"
     },
     {
-      "fetched_at": "2026-08-11T16:00:11.170327Z",
+      "fetched_at": "2026-12-28T18:05:31.054322117Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27francesouth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "fa1a495251b58311577139bf6154bdef194e5a66195302b4e12d7c6cb0c781bf"
+      "sha256": "92d394c93c7cd0f45ae4d10f7cafb3bab14ffe9af453885b28b2d856b6bf5dde"
     },
     {
-      "fetched_at": "2026-08-11T16:00:12.644451Z",
+      "fetched_at": "2026-12-28T18:05:32.765388794Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27germanynorth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f25ffc9b17ee67880609136c6de7df2f5fb5f2883ed6fd3fc3cae4fdaa27f8c5"
+      "sha256": "5040fe35cd785fb4ee8c6b2c641a09767ee683cc7fb710565ba2c96da6d7acbd"
     },
     {
-      "fetched_at": "2026-08-11T16:00:13.773Z",
+      "fetched_at": "2026-12-28T18:05:34.411338786Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27germanywestcentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "fddd228e60348024a2909d5f1c7668d2d2ea929d7bfe8f677a7ecba17dbbbb56"
+      "sha256": "728cfc41b5ca0e4623ef7f29200585bc16dfde47408d42078f4c0c97ab4c2e2b"
     },
     {
-      "fetched_at": "2026-08-11T16:00:15.476226Z",
+      "fetched_at": "2026-12-28T18:05:38.049436745Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27indonesiacentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "459338bb6981f5a25bbdc2e775a01c7e20136493bf564a30a9f8d0168c758dd7"
+      "sha256": "46d0c5c5777f1d8f3cb9458579dc43881e5bb84e8d9901e5d14ab1d3962040f8"
     },
     {
-      "fetched_at": "2026-08-11T16:00:16.51873Z",
+      "fetched_at": "2026-12-28T18:05:41.670283036Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27israelcentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "a2aa3b0eca5a80345351c92376c17125f96d98c61800fc9a108a043a8de45cec"
+      "sha256": "bab5e1e7ac6f0260f594767d4eef5806b542b349bb45d869b86970433cbbc01e"
     },
     {
-      "fetched_at": "2026-08-11T16:00:18.001796Z",
+      "fetched_at": "2026-12-28T18:05:43.22899258Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27israelnorthwest%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f632f00af7276558a0be723b4c8370e9d6102819c6411f12f50b31edb47b7af7"
+      "sha256": "2a526c887fe131fca929f1e185375335ac026222edcd850677256afdfe5ff8c4"
     },
     {
-      "fetched_at": "2026-08-11T16:00:18.986705Z",
+      "fetched_at": "2026-12-28T18:05:44.850689925Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27italynorth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "ca9db7198c4a7d1a637c0826dc0e8f46ef754d34114dfa998b3a3e349931cdaa"
+      "sha256": "80d661c7221b17a706ba6aefecb6d18829c62caa24f025051055d291bf38676a"
     },
     {
-      "fetched_at": "2026-08-11T16:00:20.676109Z",
+      "fetched_at": "2026-12-28T18:05:47.188703381Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27japaneast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "36d8b46279e164dec8f76177c49314c8ed6b3d9a94330f15d7b1a66bb3a3d0d6"
+      "sha256": "05c44c271bdd86dd340f0f2ff77f79598b795f8deac2cc2e7fedeb9d4f2fe7e7"
     },
     {
-      "fetched_at": "2026-08-11T16:00:23.124568Z",
+      "fetched_at": "2026-12-28T18:05:50.546943205Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27japanwest%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "988bf494148da696cbfd0eb5d4e7311e196476d357bce3e080e7715c070eeae7"
+      "sha256": "d0f29e16bcc76408822259688f3e19bbbe7857b8670d9209e962da5278c64e2b"
     },
     {
-      "fetched_at": "2026-08-11T16:00:24.681632Z",
+      "fetched_at": "2026-12-28T18:05:52.943299066Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27koreacentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f24e8364b755d674fd7faf4af0f094bedd86fd61dbbcac846f631aa96964a3c9"
+      "sha256": "26901b281eac08edde76cfeceac4b0f845017ef0193cb444693c74e4727c0c9a"
     },
     {
-      "fetched_at": "2026-08-11T16:00:26.123059Z",
+      "fetched_at": "2026-12-28T18:05:56.112268092Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27koreasouth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "d10a821610efcc1632a17dc53da7ae5264064fd5100a592c7e7a943fcf53f833"
+      "sha256": "ba66ee13129bdbc79af70b418ccbecd412c29e6f7be1e0e22a7719c2cd053746"
     },
     {
-      "fetched_at": "2026-08-11T16:00:27.153914Z",
+      "fetched_at": "2026-12-28T18:05:58.152718517Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27mexicocentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "5ce41817782034e4db4581ff4535c3c5e43e6d5b6f7d8367c73fc1ee300ed405"
+      "sha256": "e385d01ba72943b579ed3cfbe54c37e17a7d0c2ef54df2dfab605edd32847a70"
     },
     {
-      "fetched_at": "2026-08-11T16:00:28.847574Z",
+      "fetched_at": "2026-12-28T18:06:00.454859073Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27newzealandnorth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "3ac8b01465c6c67ce4c582a9844b533381a6788f541a3fd53c8412d3712f1d16"
+      "sha256": "6a2ca3486660b096178f687f3c6d3da5bbe3a5d4c6d8547e36e58853ff2101e9"
     },
     {
-      "fetched_at": "2026-08-11T16:00:29.873689Z",
+      "fetched_at": "2026-12-28T18:06:01.820860802Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27northcentralus%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "ab34a314eab39867b6921fa1e6377dfac064bc91b5fbac163bd498d572f29501"
+      "sha256": "7e0346c3c1bdb732c1b150b1fdddcd80d0f6a8062be7966c08d51b864bac57e6"
     },
     {
-      "fetched_at": "2026-08-11T16:00:31.30795Z",
+      "fetched_at": "2026-12-28T18:06:04.421045735Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27northeurope%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "d0485dc04e030a7259831bf35d9d7cc820745b87bea4a6a21f600bc142205280"
+      "sha256": "0a78f1b7f034ad2f4d9624014f21858e41ab43ae57d4942ca35fcf2f272f7183"
     },
     {
-      "fetched_at": "2026-08-11T16:00:33.23659Z",
+      "fetched_at": "2026-12-28T18:06:08.106782718Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27norwayeast%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f06a9c696524e0f344085f7954b81493b9d6c29f61dabcb87df33589de843139"
+      "sha256": "596ce4a1e93f784e44dc589789f4250a5d8790adc36c233ba6004012e92ff785"
     },
     {
-      "fetched_at": "2026-08-11T16:00:34.677442Z",
+      "fetched_at": "2026-12-28T18:06:10.180618553Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27norwaywest%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "69be41cc6200f1520706ebc31a34b6694ac21a6a7d05b20d969bd9d930b710cb"
+      "sha256": "6fd7ee392abf4ce9e6c0b7f6b25f5daf302979a6f0bc8fd98d3527b0a695e80e"
     },
     {
-      "fetched_at": "2026-08-11T16:00:36.652853Z",
+      "fetched_at": "2026-12-28T18:06:12.427071128Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27polandcentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "3d787a9c4b2a9735c8fff23f6b85c38a3b8cafe3fe3e5b9dffbe222b5d962ecb"
+      "sha256": "081471a53e2bc2b39fc00d7213228749072eb86a0c223ca2bad59249057b718b"
     },
     {
-      "fetched_at": "2026-08-11T16:00:38.495126Z",
+      "fetched_at": "2026-12-28T18:06:15.155677042Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27qatarcentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "5d559a49a898c3256362cedbc8ee36d4ba34509cdd6c6b51ed9abb782ee1b18f"
+      "sha256": "974860aecbfdd14fc4127478e85f360a627eb1e69034e387f7e68929bc4324b2"
     },
     {
-      "fetched_at": "2026-08-11T16:00:39.677818Z",
+      "fetched_at": "2026-12-28T18:06:17.149182525Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27southafricanorth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "f7ede9d69790cf3253097b503a9cdd2b308da4ba0d1fea316da9fcfa777b9b87"
+      "sha256": "77caebc02b0ca9877f9dcacac7ae2a1447cfaca501e36c0eb26686191d3cee1d"
     },
     {
-      "fetched_at": "2026-08-11T16:00:41.250506Z",
+      "fetched_at": "2026-12-28T18:06:19.487035599Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27southafricawest%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "401ec5bccc43ca1f7ad5d62db0a415b9b4dcc3bc00f81ba0093b830d3de428fe"
+      "sha256": "4ac43fb95eae6e3cf0509b33ef3ca9a247f5e3e649eda2ec54cc5f84402c54fd"
     },
     {
-      "fetched_at": "2026-08-11T16:00:42.421146Z",
+      "fetched_at": "2026-12-28T18:06:21.05669196Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27southcentralus%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "2e8a066617d0c96418c4ab3cd899807206eeded2fbf6eb4be960ff3ca4afdd00"
+      "sha256": "239ef2e2d4b6c774b775d0af48a20675e41a44a0a140e737d1417e3009b49fc8"
     },
     {
-      "fetched_at": "2026-08-11T16:00:44.612876Z",
+      "fetched_at": "2026-12-28T18:06:25.09592411Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27southeastasia%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "343bb61fd504d041d09c695965327ddc1eb7f73c89ef9e432f664c50a9c7c095"
+      "sha256": "dc4c619eaf1f83b5211f28af655405e97084e7dbd503b7a508cc894ef9e80c46"
     },
     {
-      "fetched_at": "2026-08-11T16:00:46.54034Z",
+      "fetched_at": "2026-12-28T18:06:27.273792146Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27southindia%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "1f2dcf29910975e78aaef5474badbdc78321a93489073c344fdc1c0619cbddb0"
+      "sha256": "d73294506b907f9b1d6a45dca933e2e8ff9383797206ff74bb625f72a590ef14"
     },
     {
-      "fetched_at": "2026-08-11T16:00:48.083668Z",
+      "fetched_at": "2026-12-28T18:06:29.446472316Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27spaincentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "0b907f0a4df8010f66701d3fe6582a48c635f0d78c6f246c534201e04586c523"
+      "sha256": "b9e0d4824878e222e7a5f55834456d50dbab0a16a88ab5dfeb9c7b9a77372370"
     },
     {
-      "fetched_at": "2026-08-11T16:00:49.387861Z",
+      "fetched_at": "2026-12-28T18:06:31.806781184Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27swedencentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "0ed89ee68b96acb6d1792f2f6d7279b7308b753086166f9e61dc85109ca2adca"
+      "sha256": "04a702fdf1320fc013103fa1830e884204c407b6872f95e22297220422db51a5"
     },
     {
-      "fetched_at": "2026-08-11T16:00:51.114399Z",
+      "fetched_at": "2026-12-28T18:06:35.631706262Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27swedensouth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "b88a8dd8313fd1f79d2986df3e1a01e55d3960547c7f502461889b1ad73ea3af"
+      "sha256": "a30bf40498663c41719128be9cdad89b639c0cc94ebb6c5731d23ac51a58daf1"
     },
     {
-      "fetched_at": "2026-08-11T16:00:52.077513Z",
+      "fetched_at": "2026-12-28T18:06:37.126760964Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27switzerlandnorth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "579c184454b97cd4f646930ce2633c39f8b72f2caadac077fae148251d617733"
+      "sha256": "f86e5369f573df47791ac8b0e22ff98b5c1ebf4cf09b1bd54b4ec9c0bfe22205"
     },
     {
-      "fetched_at": "2026-08-11T16:00:53.458299Z",
+      "fetched_at": "2026-12-28T18:06:39.989336941Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27switzerlandwest%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "284c9fcceb954f87878687a4493a424f2ad89ef30109d0975b3ff1fea4f27b93"
+      "sha256": "f0a77050f6f74d444b13998f4fc869c9da1e286738a07de1d50217e741910651"
     },
     {
-      "fetched_at": "2026-08-11T16:00:54.508377Z",
+      "fetched_at": "2026-12-28T18:06:41.728645284Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27uaecentral%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "047edca1971c005ff5d12c043497ab500ce39e34169b6682fbd364529f42375b"
+      "sha256": "ff2cb56f8fb1c231853abd82c80f36faa1386ce29a7b8bb6e97b2f1e562c125c"
     },
     {
-      "fetched_at": "2026-08-11T16:00:55.888143Z",
+      "fetched_at": "2026-12-28T18:06:43.755103624Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27uaenorth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "d799998f8a6499dd7f5cc42f6cc0849a89af8843f815b86c8527821f560f9258"
+      "sha256": "b7d8bfae31744a0d62f0a7793546d7579e5f56f85ea0e5017761664253606f1e"
     },
     {
-      "fetched_at": "2026-08-11T16:00:57.431973Z",
+      "fetched_at": "2026-12-28T18:06:46.246421696Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27uksouth%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "9e83015ffa15ada7c04c1734cbd51a6270b71cafea33944198b5f24d687fdb55"
+      "sha256": "d5a09311c235e586208325a10c80795022dd6ed2d7563172f5a374bb3c55de9a"
     },
     {
-      "fetched_at": "2026-08-11T16:00:59.826258Z",
+      "fetched_at": "2026-12-28T18:06:49.779838204Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27ukwest%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "5bcc42b9a4f197a15f91d58911070bfe79336e5e23528850fa6ae35995ef76e4"
+      "sha256": "a7c7b897432fb34d8d1553f76532522ce4d620e6d9e15e3a81144e6293a8b63c"
     },
     {
-      "fetched_at": "2026-08-11T16:01:01.554088Z",
+      "fetched_at": "2026-12-28T18:06:51.842842623Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27westcentralus%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "a58f2ad093c0cb4d4fd18161d9c583b5ad8e2720e65037e6d763a82cd131e39d"
+      "sha256": "46afb57e82093d037884c29f00f649fcf3151a58bc13bbc1993a3cd58453afb0"
     },
     {
-      "fetched_at": "2026-08-11T16:01:03.121436Z",
+      "fetched_at": "2026-12-28T18:06:53.422925327Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27westeurope%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "4aec5218d42569aceface4027c356c7b94abcb3e8853e624b6c4b483238dde8b"
+      "sha256": "db210da9e93889c40d3680eae54b7e06ca3305f4e65f3b4fa499d7f12f67b4e2"
     },
     {
-      "fetched_at": "2026-08-11T16:01:05.483668Z",
+      "fetched_at": "2026-12-28T18:06:55.72809387Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27westindia%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "e2bf0d3a8cee6fd1ed41310383bb50b54d8fe682be15180def791122be3d60e5"
+      "sha256": "e301ae10eaf9769696237966b0d9d9764b241b6ebfdeacded1c0a8d5a2b52ceb"
     },
     {
-      "fetched_at": "2026-08-11T16:01:06.492426Z",
+      "fetched_at": "2026-12-28T18:06:56.934674497Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27westus%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "acab451a2781db0c71d6f2ed24ce3f471bab22abbdfcf0e231dd175c2201eaa5"
+      "sha256": "36074aca86c1d4ead77c40a5ee1ebb25d1a4ec443b7da8d2267e1db57c128c92"
     },
     {
-      "fetched_at": "2026-08-11T16:01:08.500124Z",
+      "fetched_at": "2026-12-28T18:06:59.48773607Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27westus2%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "a670acd42690f986864484c15d6f12d4513cd87af64f051aecae7e18075f009d"
+      "sha256": "14ffe1acf4904349ee1dd07c3cb2888112da7ec6827b6723f8fe15a3fb0caf18"
     },
     {
-      "fetched_at": "2026-08-11T16:01:10.2748Z",
+      "fetched_at": "2026-12-28T18:07:03.308698149Z",
       "observed_at": null,
       "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+armRegionName+eq+%27westus3%27+and+priceType+eq+%27Consumption%27\u0026api-version=2023-01-01-preview\u0026currencyCode=USD",
-      "sha256": "9618d64711b031d107387503cdd09ff3844f84246fd8bdaf4fdc7473337bd035"
+      "sha256": "e8643e51b6db9c5a21e4319dfc97c16b14b06dbcad71869fce855b0fa6f3f588"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.172854Z",
+      "fetched_at": "2026-12-28T18:04:43.533135535Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/bsv2-series",
-      "sha256": "99b08b24404f395ea73a8708626efba82ae5eca49ca3d3d5263fe6704f59ead8"
+      "sha256": "721bdf2d47233d8b9a3e4a8d9bb42d3e7a8d927ba713531c5e749e5dd9ec43ca"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.312642Z",
+      "fetched_at": "2026-12-28T18:04:43.900974779Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/basv2-series",
-      "sha256": "db9e4dcfaedce8c58f6c3565affddbcd522270bbca9df9b29c0208dd596ac0ac"
+      "sha256": "afc415a95166a19a818c6c2aeaad1e89966ab0bb8f7663cda10923db15101cc1"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.326248Z",
+      "fetched_at": "2026-12-28T18:04:44.071997306Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/bpsv2-series",
-      "sha256": "be591bb5da44efce2192ae596447d1460f86b0d398069ae705a5defccf20ffb0"
+      "sha256": "8865a7cc39c97c0e8814ace8821467de52986256d96da45824d3d01d4fbf2c45"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.339149Z",
+      "fetched_at": "2026-12-28T18:04:44.36257924Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dv5-series",
-      "sha256": "9c842c4b9b68229e8c8dbb49e49beaf3dcb008b855ebb4cd81c6ce77d86f0b53"
+      "sha256": "cf1c2738632e1d119e66974db946d0d66a50f2743f16ecd5ac3bcd325a5fac4a"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.35Z",
+      "fetched_at": "2026-12-28T18:04:44.686783516Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv5-series",
-      "sha256": "44a6ff11a9035a206dc73b2703167d968e6694a5e4d795b623de911d2507f19f"
+      "sha256": "e44f79a9c84b948117c6f92b4999a7202ec2fa23445a76af9614ab75d07f36b8"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.363878Z",
+      "fetched_at": "2026-12-28T18:04:44.884109563Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddv5-series",
-      "sha256": "9ed86fc61b4f3baaaa18c538eaa6ff97bec65eb166d0b91c743121ad92e832b7"
+      "sha256": "7f5edde250f8ae19459e548df7791b18a150a4215e3e84acf77aa38bd6b87131"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.374794Z",
+      "fetched_at": "2026-12-28T18:04:44.957535617Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/ddsv5-series",
-      "sha256": "93d2ca66fa14d78b368d51b077ae05ddb127c6a54a99709767edd3147e16e828"
+      "sha256": "1a76bc1072025d5918c073fa9964158ebf424f50d1f059c3508204c81e9f8008"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.387911Z",
+      "fetched_at": "2026-12-28T18:04:45.118782497Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dasv5-series",
-      "sha256": "f9f6e019467a7302039ce135d39386c6bae8961bf5a0b415e9b1255285e8cde6"
+      "sha256": "287dee22f9abe86674f7b4419e5ca923bdc92502d42787ac97616739e0e3a5aa"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.398139Z",
+      "fetched_at": "2026-12-28T18:04:45.190179089Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dadsv5-series",
-      "sha256": "d5ef2cd697ade3bc1300ea6f289c595a313ba4ea9b66c251e1570caea44ad1f2"
+      "sha256": "c2af40b5e85a8191dabffb0d28d31e86a0c62af51d4fa9fe1d118ad8a4e1abb7"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.408325Z",
+      "fetched_at": "2026-12-28T18:04:45.358016144Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dpsv5-series",
-      "sha256": "f8a683bc9708730e14d06975f30b2f0b53f1808e2b212d7dd4931c86bc4c2d7c"
+      "sha256": "1f1490e71783c56de6abb08c85109007394d75390981b95338f9e9a19c10b547"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.419563Z",
+      "fetched_at": "2026-12-28T18:04:45.48269617Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dpdsv5-series",
-      "sha256": "7bc7ea4e7874e16cdced53b74f620e7f2264319162e15a549bc1b4fee20c02fd"
+      "sha256": "e7a0cd900b90a24f8874d49cb821fa8ac40b8067b22db925201ff9afac59f717"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.430979Z",
+      "fetched_at": "2026-12-28T18:04:45.638624834Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dsv6-series",
-      "sha256": "d9cdb3a4880adafd713b17b360af9c337ccc7c09764d21038ea6904fe70dcef0"
+      "sha256": "4c8b4a1dd79c5153523a445e2a498aa425f0fe27e54f3be0183f6c6a53d5391d"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.443658Z",
+      "fetched_at": "2026-12-28T18:04:45.732340303Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dasv6-series",
-      "sha256": "a19bbb278aa1defb07813cb4890660a8676ec2277cfe1d4ea0e75127ef3560ad"
+      "sha256": "d79f891dcd035d588b39dee4c37089adb834f56d7046141d35032b8c5c51e99c"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.453523Z",
+      "fetched_at": "2026-12-28T18:04:45.878471266Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dalsv6-series",
-      "sha256": "663de9e4e169608232abe9fef7bdc8d81c323ed919eb4557fe868ce406328351"
+      "sha256": "9ea2e918e85b5cb54856f4cb0c7ac4b291eac8cef53ddf6b9603e6650cf2f21c"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.465892Z",
+      "fetched_at": "2026-12-28T18:04:46.031402622Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/general-purpose/dpsv6-series",
-      "sha256": "43593dd3dac3abca0b276a4741337d416cd8cb18641cd64ea1fb11bbecac9b49"
+      "sha256": "77f2b73538d14d31db0519b65b113cba4c91f7b846bde4e63ed6ae4eacf3b5d7"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.47658Z",
+      "fetched_at": "2026-12-28T18:04:46.120734354Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fsv2-series",
-      "sha256": "383e949381cbd724e6cd5c40ec437ee11991c2d4e232459ed3d5571b754c41dc"
+      "sha256": "ddc241701b61d890e227c95706b9955d63509eb94ccb1000eb3093e4c48cc75d"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.486979Z",
+      "fetched_at": "2026-12-28T18:04:46.22642507Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/fasv6-series",
-      "sha256": "dcbda32b4a17a167fc85380dcd0fda51de3116c09920d1e5688662aeeba3e74e"
+      "sha256": "706b87028f5937f8f510956f3785f932ebeab7478dbbde8fc638bbda8ea7322b"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.497072Z",
+      "fetched_at": "2026-12-28T18:04:46.325917203Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/compute-optimized/falsv6-series",
-      "sha256": "c8f5b069b62b88b771f411133e17820e40772ba4c0166577e6f214fa79f30613"
+      "sha256": "66daccf32265b64d9bd3d4d72a30455623ba217bf7b9f06b5ad3b63198101d33"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.508391Z",
+      "fetched_at": "2026-12-28T18:04:46.560411973Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/ev5-series",
-      "sha256": "27fd785c82fe5f8c14c827d0bc9e6e22d760101b2394eb8461c2f0e79884780d"
+      "sha256": "bf0fad9bd8f8d2f5315b3118a2d9f6e19725980903f9194b725f93f1ab06f18b"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.518537Z",
+      "fetched_at": "2026-12-28T18:04:46.62425351Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/esv5-series",
-      "sha256": "7706065220ab55b8e6e9dab4f888ac4b78558ef8208ac79e5020897431f16bba"
+      "sha256": "1862b353ec7ec145334be856fe7b8211dfc1b27425820e062c071dfbe7782a86"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.529478Z",
+      "fetched_at": "2026-12-28T18:04:46.966726749Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/edv5-series",
-      "sha256": "9cad9ac3da2e5a0547519f610396abced2fe4e7358d86f30946e1e8314dd9264"
+      "sha256": "9cd2b8ea5d08c305fa0ccfec45ee906effce78f65733c507be9db75d49007d41"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.541858Z",
+      "fetched_at": "2026-12-28T18:04:47.057929153Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/edsv5-series",
-      "sha256": "4437cc8d5fd313be59e7d97080d660c43ab57df796c680a2c743a60fa1929da5"
+      "sha256": "a911f44c22d0f4eeed92c19a875cf68247483ec5ca6c6e42811de3e6cd1a3b3b"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.552374Z",
+      "fetched_at": "2026-12-28T18:04:47.280548081Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv5-series",
-      "sha256": "5283abd1d6435bb4f39f6187a4ecabd8eefb3ad9976cf095110038ca4ad2575d"
+      "sha256": "47202066abbfe752ecd5a965e492c46ab6bafefc3de0fa7e634d502e301057a3"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.564985Z",
+      "fetched_at": "2026-12-28T18:04:47.386857943Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/epsv5-series",
-      "sha256": "7d0775a67a696f0c59c3468e1ab9f43b31529f8d6195822b94c57af4b466c3bd"
+      "sha256": "a72af4efdff50db08d8c5c889a410c8a321a9fa3ca95cdda38e2a19517bc9825"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.576742Z",
+      "fetched_at": "2026-12-28T18:04:47.670333607Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/esv6-series",
-      "sha256": "610d0230f2295fd8d6fd8e15a097ffe3d69e166fb524242a1b7ef2255ae239ce"
+      "sha256": "16ad8bef70981776ee162c2774fddba3bc5722b0241aa4dc987037572a5473bf"
     },
     {
-      "fetched_at": "2026-08-11T15:59:45.587779Z",
+      "fetched_at": "2026-12-28T18:04:47.790020875Z",
       "observed_at": null,
       "url": "https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/memory-optimized/easv6-series",
-      "sha256": "444b48dfe4404816d8629afb52128e0267b65004cfac5a4ba7a100a37462a02c"
+      "sha256": "41e10a34e97f118be68603d283e7812af686bfb384ac2cf383b01e9662cab6f5"
     }
   ],
   "min_records": {
